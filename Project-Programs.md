@@ -1,4 +1,3 @@
-This project is a set of 11 programs combined in 1 to create a resort with: a beach, a lake, a waterfall on a mountain, and a hotel. This project uses a beginner's mining turtle.
 
 **Project Programs**
 
