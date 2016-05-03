@@ -37,3 +37,20 @@ Prog 11: Hotel build:
 Builds hotel structure.
 
 END
+'
+*Resort Programs
+
+Hotel Room password:
+print("Enter Password to gain access to Room: 1")
+password = read("*")
+if password == "RM. 1100110" then
+print("Password Accepted")
+redstone.setOutput("back",true)
+sleep(12)
+redstone.setOutput("back",false)
+os.shutdown()
+else
+print("ACCESS DENIED, Wrong Password")
+sleep(2)
+os.shutdown()
+end
