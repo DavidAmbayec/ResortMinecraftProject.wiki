@@ -16,3 +16,6 @@ Verifies guest for security purposes.
 
 Prog. 5: Elevator:
 Allows access to elevators, gives instructions on how to use them.
+
+Prog. 6: Room Key System:
+Detects room key and allows access to hotel room.
