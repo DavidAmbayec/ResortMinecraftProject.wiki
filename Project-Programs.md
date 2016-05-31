@@ -20,5 +20,5 @@ Allows access to elevators.
 Prog. 6: Elevator Instructions:
 gives instructions on how to use them.
 
-Prog. 6: Room Key System:
+Prog. 7: Room Key System:
 Detects room key and allows access to hotel room.
