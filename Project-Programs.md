@@ -14,8 +14,11 @@ Welcomes guest and gives information about resort and security.
 Prog. 4: Security stage 2:
 Verifies guest for security purposes.
 
-Prog. 5: Elevator:
-Allows access to elevators, gives instructions on how to use them.
+Prog. 5: ElevatorStartup:
+Allows access to elevators.
+
+Prog. 6: Elevator Instructions:
+gives instructions on how to use them.
 
 Prog. 6: Room Key System:
 Detects room key and allows access to hotel room.
