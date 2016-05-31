@@ -1,1 +1,1 @@
-This project is a set of 11 programs combined in 1 to create a resort with: a beach, a lake, a waterfall on a mountain, and a hotel. This project uses a beginner's mining turtle. [(April 25th) Code is almost complete. Turtles have to build mountain river, decorate hotel, and add river/lake water.]
+This project is a Minecraft Resort. This project isn't about building a resort but operating a resort. Programs like security, elevator, hotel booking system and more operate the resort. This project uses mostly ComputerCraft Computers (not turtles).
